@@ -104,30 +104,37 @@ section[id] { scroll-margin-top: 76px; }
   display: inline-block;
   font-family: var(--sans);
   font-weight: 700;
-  font-size: .84rem;
+  font-size: .875rem;          /* 14px, same as the real page */
   line-height: 1.2;
-  letter-spacing: .05em;
+  letter-spacing: 0;
   text-transform: uppercase;
   text-align: center;
-  padding: 16px 26px;
+  padding: 16px 32px;
   border: 0;
-  border-radius: 6px;
+  border-radius: 5px;
   cursor: pointer;
   text-decoration: none;
-  transition: transform .18s ease, box-shadow .18s ease, filter .18s ease;
+  transition: all .3s ease;
 }
 .btn-gold {
-  background: var(--gold);
-  color: #23273D;
-  box-shadow: 0 4px 14px rgba(198, 167, 94, .45);
+  background: linear-gradient(135deg, #C9A84C 0%, #D4B85A 50%, #C9A84C 100%);
+  color: #1a233e;
+  box-shadow: 0 4px 15px rgba(201, 168, 76, .3);
 }
-.btn-gold:hover { transform: translateY(-1px); box-shadow: 0 7px 20px rgba(198, 167, 94, .55); filter: brightness(1.05); }
-.btn-gold:active { transform: translateY(0); box-shadow: 0 2px 8px rgba(198, 167, 94, .45); }
+.btn-gold:hover {
+  background: linear-gradient(135deg, #D4B85A 0%, #DEC56A 50%, #D4B85A 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 25px rgba(201, 168, 76, .45);
+}
+.btn-gold:active { transform: translateY(0); }
 .btn:focus-visible { outline: 3px solid var(--gold-navy); outline-offset: 3px; }
 
-.btn-lg { width: 100%; max-width: 420px; padding: 16px 24px; font-size: .86rem; }
-.btn-xl { width: 100%; max-width: 460px; padding: 18px 24px; font-size: .92rem; }
-.btn-sm { width: auto; padding: 12px 18px; font-size: .74rem; }
+.btn-lg { width: 100%; max-width: 420px; padding: 16px 32px; font-size: .875rem; }
+.btn-xl { width: 100%; max-width: 460px; padding: 18px 32px; font-size: .9375rem; }
+/* the button in the top right of the header — copied from the real page */
+.btn-sm { width: auto; padding: 10px 24px; font-size: .875rem; letter-spacing: 1px; border-radius: 4px; }
+.btn-sm.btn-gold { background: #c9a24d; box-shadow: none; }
+.btn-sm.btn-gold:hover { background: #D4B85A; transform: translateY(-1px); box-shadow: none; }
 
 .cta-block { display: flex; flex-direction: column; align-items: center; margin-top: 30px; }
 .cta-note {
