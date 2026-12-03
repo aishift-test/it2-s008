@@ -308,20 +308,21 @@ body.nav-open .site-nav { display: flex; }
 
 /* ---------- section 3: about ---------- */
 .about-photo {
-  width: 170px;
-  height: 190px;
+  width: 190px;
+  aspect-ratio: 4 / 5;
   margin: 0 auto 24px;
   border: 2px solid var(--gold);
   border-radius: var(--radius);
   background: var(--navy-card);
-  color: #7C8399;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  font-size: .8rem;
-  letter-spacing: .04em;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+.about-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
 }
 .about-copy {
   max-width: 560px;
@@ -704,7 +705,7 @@ body.nav-open .site-nav { display: flex; }
   .concern-list { grid-template-columns: 1fr 1fr; }
 
   .stats-grid { grid-template-columns: repeat(4, 1fr); }
-  .about-photo { width: 200px; height: 224px; }
+  .about-photo { width: 220px; }
 
   .cards-3 { grid-template-columns: repeat(3, 1fr); }
   .cards-2 { grid-template-columns: 1fr 1fr; }
