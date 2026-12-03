@@ -211,16 +211,16 @@ body.nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate
 }
 body.nav-open .site-nav { display: flex; }
 .site-nav a {
-  color: var(--on-navy);
+  color: #cbd5e0;
   text-decoration: none;
-  font-size: .95rem;
+  font-size: .9375rem;
   font-weight: 500;
   padding: 11px 4px;
   border-bottom: 1px solid rgba(255, 255, 255, .06);
 }
-.site-nav a:hover { color: var(--gold-navy); }
-.site-nav .btn { margin-top: 14px; color: #23273D; border-bottom: 0; }
-.site-nav .btn:hover { color: #23273D; }
+.site-nav a:hover { color: #fff; }
+.site-nav .btn { margin-top: 14px; color: #1a233e; border-bottom: 0; }
+.site-nav .btn:hover { color: #1a233e; }
 
 /* ---------- hero ---------- */
 .hero {
@@ -718,7 +718,7 @@ body.nav-open .site-nav { display: flex; }
     display: flex;
     flex-direction: row;
     align-items: center;
-    gap: 22px;
+    gap: 30px;
     padding: 0;
     background: none;
     border: 0;
