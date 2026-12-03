@@ -62,7 +62,7 @@ a { color: inherit; }
   width: 100%;
   max-width: 620px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 30px;
 }
 .container.narrow { max-width: 720px; }
 
@@ -448,10 +448,12 @@ body.nav-open .site-nav { display: flex; }
   top: 8px;
   width: 11px;
   height: 6px;
-  border-left: 2.4px solid var(--gold);
-  border-bottom: 2.4px solid var(--gold);
+  border-left: 2.4px solid var(--ink);
+  border-bottom: 2.4px solid var(--ink);
   transform: rotate(-45deg);
 }
+/* on a dark section the tick has to be gold to stay visible */
+.on-navy .check-list li::before { border-color: var(--gold); }
 .cross-list li::before {
   left: 5px;
   top: 10px;
